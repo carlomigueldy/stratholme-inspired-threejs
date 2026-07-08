@@ -8,8 +8,7 @@ build/
 .vite/
 
 # Local environment and secrets
-.env
-.env.*
+.env*
 !.env.example
 
 # Vercel local project metadata / generated env

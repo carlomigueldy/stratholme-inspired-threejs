@@ -6,7 +6,9 @@
 
 ## Production URL
 
-Deployment is pending. This README will be updated with the Vercel production URL after the first production deploy.
+Live production deployment: **https://stratholme-inspired-threejs.vercel.app**
+
+GitHub repository: **https://github.com/carlomigueldy/stratholme-inspired-threejs**
 
 ## Screenshot
 
